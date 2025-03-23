@@ -8,4 +8,4 @@ This page is for standardising the titles of the pages (image bellow).
 
 Change the "/Home" part to the specific department/page (e.g. D.Gov/Home/President) then if subpages do another "/words" (e.g. D.Gov/President/Our-Plan)
 
-Use capitals for new words (even Of/The) and put - for spaces between words (looks nicer then _)
+Use capitals for new words (even Of/The) and put "-" for spaces between words (looks nicer then "_")
